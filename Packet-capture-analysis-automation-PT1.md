@@ -63,4 +63,8 @@ So now that we have a proof of concept let's rectify the following:
 1. This script is painfully non-performant, it would take approximately 14 minutes to process the entire 4 million packet capture.
 2. The packet capture is relatively sterile: The host machine was not communicating with other services.
 
+[PART 2](https://github.com/ThomasMASmith/PyToolsForPCAP/wiki/Packet-capture-analysis-automation-PT2)
+
+
+
 
