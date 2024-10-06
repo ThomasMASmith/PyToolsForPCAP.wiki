@@ -2,9 +2,9 @@
 
 ## Setup
 
-### 1. Staging
+### 1. Capturing packets
 
-**1.1**
+**1.1** **Staging**
 
 What you will need:
 * Host machine (10.0.0.151)
@@ -15,7 +15,7 @@ What you will need:
 * A python environment
   * I am using the host machine for this purpose.
 
-**1.2**
+**1.2** **Execution**
 
 I am using two physical machines: one is hosting an apache server with a static webpage, and the other is initiating the attack. A firewall rule is added to allow traffic over port 80 from the attacking machine to the host:
 
@@ -30,6 +30,10 @@ Now that the host is capturing packets, we'll issue our syn flood from the attac
 `hping3 -S --flood - p 80 10.0.0.151`
 
 ![Screenshot from 2024-10-05 22-11-47](https://github.com/user-attachments/assets/f98f0210-223e-4a89-a23d-df247e2e5e05)
+
+After issuing the SYN flood for a sufficient amount of time, we can cancel the execution on the attacker machine, and stop the packet capture on the host machine
+
+**1.3** **Taking a sample**
 
 It may be advisable to limit how long you run the flood for - over 4 million packets will be a bit tough to process. The packet capture for this run is 260MB. We can cut this down easily with wireshark:
 
