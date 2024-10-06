@@ -53,7 +53,14 @@ Using the scapy library, we can analyze the packet capture sample to assess a po
 * An excessive amount of SYN requests targeting the host
 * The SYN requests go unanswered, leaving a half open connection
 
-This is easily done with just a few simple lines found here: 
+This is easily done with just a few simple lines found [here](https://github.com/ThomasMASmith/PyToolsForPCAP/blob/main/pcapanalysisV1.py).
+ 
+![Screenshot from 2024-10-05 22-46-29](https://github.com/user-attachments/assets/6b7f2f0a-86ee-415c-b642-36969f50eeb8)
 
+By looking at the simple output we can see an excess amount of SYN request packets, and an equal number of SYNACK packets. These two numbers alone confirm that a SYN flood has taken place.
+
+So now that we have a proof of concept let's rectify the following:
+1. This script is painfully non-performant, it would take approximately 14 minutes to process the entire 4 million packet capture.
+2. The packet capture is relatively sterile: The host machine was not communicating with other services.
 
 
