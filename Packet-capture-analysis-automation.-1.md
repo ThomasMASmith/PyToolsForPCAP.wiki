@@ -40,8 +40,8 @@ It may be advisable to limit how long you run the flood for - over 4 million pac
 
 ![markpackets](https://github.com/user-attachments/assets/43a2032e-744a-42bb-8ef7-1ec54144a94c)
 
-By selecting the first packet, then scrolling down to packet 1000, then clicking the 1000th packet while pressing shift, we can select the first 1000 packets. Press ctrl + m to mark these packets
+By selecting the first packet, then scrolling down to packet 1000, then clicking the 1000th packet while pressing shift, we can select the first 1000 packets. Press ctrl + m to mark these packets.
 
 ![Screenshot from 2024-10-05 22-21-19](https://github.com/user-attachments/assets/494772c7-dea9-4171-90bc-702d0acea151)
 
-When exporting, select 'Marked packets only'
+When exporting, select 'Marked packets only'.
