@@ -45,3 +45,9 @@ By selecting the first packet, then scrolling down to packet 1000, then clicking
 ![Screenshot from 2024-10-05 22-21-19](https://github.com/user-attachments/assets/494772c7-dea9-4171-90bc-702d0acea151)
 
 When exporting, select 'Marked packets only'.
+
+### 2. Analyzing the sample
+
+Using the scapy library, we can analyze the packet capture sample to assess a potential attack
+
+
