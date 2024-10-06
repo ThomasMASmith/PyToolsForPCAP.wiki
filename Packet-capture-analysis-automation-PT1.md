@@ -55,7 +55,23 @@ Using the scapy library, we can analyze the packet capture sample to assess a po
 
 This is easily done with just a few simple lines:
 
-``
+`def detect_synflood(capture):
+    capture = rdpcap(capture)
+    print('Number of packets:' + str(len(capture)))
+    syn_count = 0
+    ack_count = 0
+    syn_ack_count = 0
+    noTCP = 0
+    for packet in capture:
+        if packet.haslayer(TCP):
+            if packet[TCP].flags == 'SA':
+                syn_ack_count += 1
+            if packet[TCP].flags == 'S':
+                syn_count += 1
+            if packet[TCP].flags == 'A':
+                ack_count += 1
+        else:
+            noTCP += 1`
 
 
 
