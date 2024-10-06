@@ -7,10 +7,10 @@
 **1.1**
 
 What you will need:
-* Host machine
+* Host machine (10.0.0.151)
   * A method to capturing packets - I'll be using tcpdump.
   * An open port or firewall rule to allow traffic.
-* Attacker machine
+* Attacker machine (10.0.0.200)
   * A method to flood the host machine with syn packets - I'll be using hping3.
 * A python environment
   * I am using the host machine for this purpose.
