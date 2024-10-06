@@ -21,4 +21,7 @@ I am using two physical machines: one is hosting an apache server with a static 
 
 `ufw allow proto tcp from 10.0.0.200 to any port 80`
 
+After starting apache, the host is ready to collect the packet capture - tcpdump requires only one line:
+
+`tcpdump -w synflood.pcap`
 
