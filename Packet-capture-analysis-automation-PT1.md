@@ -60,7 +60,7 @@ This is easily done with just a few simple lines found [here](https://github.com
 By looking at the simple output we can see an excess amount of SYN request packets, and an equal number of SYNACK packets. These two numbers alone confirm that a SYN flood has taken place.
 
 So now that we have a proof of concept let's rectify the following:
-1. This script is painfully non-performant, it would take approximately 14 minutes to process the entire 4 million packet capture.
+1. This script is painfully non-performant, it would take approximately 14 minutes to process the 4 million packets.
 2. The packet capture is relatively sterile: The host machine was not communicating with other services.
 
 [PART 2](https://github.com/ThomasMASmith/PyToolsForPCAP/wiki/Packet-capture-analysis-automation-PT2)
