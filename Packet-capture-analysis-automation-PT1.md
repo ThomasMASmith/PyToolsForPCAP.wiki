@@ -14,6 +14,7 @@ What you will need:
   * A method to flood the host machine with syn packets - I'll be using hping3.
 * A python environment
   * I am using the host machine for this purpose.
+  * scapy library installed 
 
 **1.2** **Execution**
 
@@ -48,8 +49,14 @@ When exporting, select 'Marked packets only'.
 
 ### 2. Analyzing the sample
 
-Using the scapy library, we can analyze the packet capture sample to assess a potential attack. At the most basic level, we want to verify two things to be sure that a SYN flooding attack is taking place:
-* An excessive amount of SYN requests 
-* The SYN requests go unaswered
+Using the scapy library, we can analyze the packet capture sample to assess a potential attack. At the most basic level, we want to verify two things to be sure that a SYN flood attack is taking place:
+* An excessive amount of SYN requests targeting the host
+* The SYN requests go unanswered, leaving a half open connection
+
+This is easily done with just a few simple lines:
+
+``
+
+
 
 
