@@ -5,6 +5,7 @@
 ### 1. Staging
 
 **1.1**
+
 What you will need:
 * Host machine
 * Attacker machine
