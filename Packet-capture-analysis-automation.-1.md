@@ -29,5 +29,15 @@ Now that the host is capturing packets, we'll issue our syn flood from the attac
 
 `hping3 -S --flood - p 80 10.0.0.151`
 
-![synfloodsend](https://github.com/user-attachments/assets/6a28c6ee-7696-4bd1-b0a2-c99d08559b88)
+![Screenshot from 2024-10-05 22-11-47](https://github.com/user-attachments/assets/f98f0210-223e-4a89-a23d-df247e2e5e05)
 
+It may be advisable to limit how long you run the flood for - over 4 million packets will be a bit tough to process. The packet capture for this run is 260MB. We can cut this down easily with wireshark:
+
+
+![markpackets](https://github.com/user-attachments/assets/43a2032e-744a-42bb-8ef7-1ec54144a94c)
+
+By selecting the first packet, then scrolling down to packet 1000, then clicking the 1000th packet while pressing shift, we can select the first 1000 packets. Press ctrl + m to mark these packets
+
+![Screenshot from 2024-10-05 22-21-19](https://github.com/user-attachments/assets/494772c7-dea9-4171-90bc-702d0acea151)
+
+When exporting, select 'Marked packets only'
