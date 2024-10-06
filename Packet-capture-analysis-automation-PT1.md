@@ -48,6 +48,8 @@ When exporting, select 'Marked packets only'.
 
 ### 2. Analyzing the sample
 
-Using the scapy library, we can analyze the packet capture sample to assess a potential attack
+Using the scapy library, we can analyze the packet capture sample to assess a potential attack. At the most basic level, we want to verify two things to be sure that a SYN flooding attack is taking place:
+* An excessive amount of SYN requests 
+* The SYN requests go unaswered
 
 
