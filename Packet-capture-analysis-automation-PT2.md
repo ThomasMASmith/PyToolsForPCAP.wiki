@@ -36,9 +36,9 @@ This script isn't doing anything crazy or complex, simply parsing the pcap for i
 
 **2.** **Duration comparisons**
 
-scapy w/out parallel: 11.5 minutes, 5800 packets/second
-dpkt w parallel: 14 seconds overall, 285,000 packets/second
-scapy w/ parallel: 
+* scapy w/out parallel: 689 seconds, 5,800 packets/second
+* dpkt w parallel: 14 seconds, 285,000 packets/second
+* scapy w/ parallel: 155 seconds, 25,806 packets/second
 
 ### Parallel processing
 
