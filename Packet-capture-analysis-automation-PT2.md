@@ -17,6 +17,8 @@ Another impactful change is the introduction of the PCAP-Parallel library, by @h
 
 **1.** **Limitations**
 
+This script isn't doing anything crazy or complex, simply parsing the pcap for information. Perhaps crafting packets would be more resource intensive, especially if you're introducing scapy again - scapy being more user friendly for packet crafting than dpkt. 
+
 **2.** **Duration comparisons**
 
 scapy w/out parallel: 11.5 minutes, 5800 packets/second
