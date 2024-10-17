@@ -1,7 +1,5 @@
 # Analyzing syn flood attacks in packet captures using Python
 
-## Setup
-
 ### 1. Capturing packets
 
 **1.1** **Staging**
