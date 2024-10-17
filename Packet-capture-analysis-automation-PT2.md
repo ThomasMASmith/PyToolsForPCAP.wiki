@@ -37,9 +37,11 @@ This script isn't doing anything crazy or complex, simply parsing the pcap for i
 **2.** **Duration comparisons**
 
 Based on the pcap with 4M packets inside:
-* scapy w/out parallel: 689 seconds, 5,800 packets/second
+* Scapy w/out parallel: 689 seconds, 5,800 packets/second
 * dpkt w/ parallel: 14 seconds, 285,000 packets/second
-* scapy w/ parallel: 155 seconds, 25,800 packets/second
+* Scapy w/ parallel: 155 seconds, 25,800 packets/second
+
+It is clear that when parsing packets that the dpkt library is much more effective at achieving the same results, though with parallel processing, Scapy receives a boost to the tune of 4.4X efficiency (on my hardware) - not something to scoff at.
 
 ### Parallel processing
 
