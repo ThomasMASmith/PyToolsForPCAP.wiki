@@ -3,8 +3,12 @@
 ### Library changes 
 
 **1.** **Scapy to dpkt**  
+Perhaps the most impactful aspect of the changes is using dpkt instead of Scapy - this is due to a few reasons:
+1. Scapy handles layer traversal automatically - which is good to slim down on lines of code and make it more readable, but it also introduces complexity that analyzing a pcap of a larger size could do without. dpkt will require manual traversal, it's not the biggest deal, but checks will need to be introduced each time you want to traverse a layer.
 
-**2.** **introducing PCAPParallel**
+2. 
+
+**2.** **Introducing PCAPParallel**
 
 ### Considerations
 
