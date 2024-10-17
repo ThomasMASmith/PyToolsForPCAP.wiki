@@ -4,17 +4,23 @@
 
 **1.** **Scapy to dpkt**  
 Perhaps the most impactful aspect of the changes is using dpkt instead of Scapy - this is due to a few reasons:
+
 1. Scapy handles layer traversal automatically - which is good to slim down on lines of code and make it more readable, but it also introduces complexity that analyzing a pcap of a larger size could do without. dpkt will require manual traversal, it's not the biggest deal, but checks will need to be introduced each time you want to traverse a layer.
 
 2. dpkt handles packets as a bytestream, where as scapy handles packets at a higher level of abstraction - there are specific layers in a packet that are handled as python objects. 
 
 **2.** **Introducing PCAPParallel**
+Another impactful change is the introduction of the PCAP-Parallel library, by @hardaker. As the name suggests, it allows a user to process packet captures using multicore systems. I have a quad core processor (though it's a bit dated at this point) so your mileage may vary.
 
 ### Considerations
 
 **1.** **Limitations**
 
 **2.** **Duration comparisons**
+
+scapy w/out parallel: 11.5 minutes, 5800 packets/second
+dpkt w parallel: 14 seconds overall, 285,000 packets/second
+scapy w/ parallel: 
 
 ### Parallel processing
 
