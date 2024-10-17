@@ -15,7 +15,7 @@ Perhaps the most impactful aspect of the changes is using dpkt instead of Scapy 
             if isinstance(ip.data, dpkt.tcp.TCP):
 ```
 
-versus Scapy
+Versus Scapy
 
 ```
     for pack in capture:
