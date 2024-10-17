@@ -22,7 +22,7 @@ versus Scapy
         if pack.haslayer(TCP):
 ```
 
-2. dpkt handles packets as a bytestream, where as scapy handles packets at a higher level of abstraction - there are specific layers in a packet that are handled as python objects. 
+2. dpkt handles packets as a bytestream, where as scapy handles packets at a higher level of abstraction - the specific layers in a packet are handled as python objects, like IP, TCP, and Ethernet. 
 
 **2.** **Introducing PCAPParallel**
 
