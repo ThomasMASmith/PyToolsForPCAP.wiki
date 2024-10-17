@@ -5,7 +5,7 @@
 **1.** **Scapy to dpkt**  
 Perhaps the most impactful aspect of the changes is using dpkt instead of Scapy - this is due to a few reasons:
 
-1. Scapy handles layer traversal automatically - which is good to slim down on lines of code and make it more readable, but it also introduces complexity that analyzing a pcap of a larger size could do without. dpkt will require manual traversal; it's not the biggest deal, but checks will need to be introduced each time you want to traverse a layer. For example:
+1. Scapy handles layer traversal automatically - which is good to slim down on the number of lines and make it more readable, but it also introduces complexity that analyzing a pcap of a larger size could do without. Utilizing dpkt will require manual traversal; it's not the biggest deal, just note that checks will need to be performed each time you want to traverse a layer. For example:
 
 ```
     for timestamp, packet in pcap:
