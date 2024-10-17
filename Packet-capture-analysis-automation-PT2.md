@@ -16,4 +16,4 @@
 
 **1.** **Initial issues**
 
-**2.** **Combining threading and multiprocessing cases **
+**2.** **Combining threading and multiprocessing cases**
