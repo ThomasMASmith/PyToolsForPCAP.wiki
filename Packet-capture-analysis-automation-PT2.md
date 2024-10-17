@@ -26,7 +26,7 @@ Versus Scapy
 
 **2.** **Introducing PCAPParallel**
 
-Another impactful change is the introduction of the PCAP-Parallel library, by @hardaker. As the name suggests, it allows a user to process packet captures using multicore systems. I have a quad core processor (though it's a bit dated at this point) so your mileage may vary.
+Another impactful change is the introduction of the PCAP-Parallel library, by @hardaker. As the name suggests, it allows a user to process packet captures using multicore systems. I am using a quad core processor (though it's a bit dated at this point) so your mileage may vary.
 
 ### Considerations
 
